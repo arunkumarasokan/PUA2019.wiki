@@ -1,0 +1,1 @@
+Objective: To make life easy for people organizing and teams involved in various outdoor team sport /games (e.g. cricket, baseball soccer, football, Hockey etc. ) to track, notify and report on different games in a tournament.
